@@ -1,3 +1,6 @@
+# Author: Yan Cong
+# Date: December, 21, 2026
+
 if (!requireNamespace("lmerTest", quietly = TRUE)) install.packages("lmerTest")
 if (!requireNamespace("dplyr", quietly = TRUE)) install.packages("dplyr")
 if (!requireNamespace("readr", quietly = TRUE)) install.packages("readr")
