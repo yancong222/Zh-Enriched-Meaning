@@ -1,4 +1,4 @@
-Unnamed: 0	context	sanity_check	sanity_check_key	utterance	binary_q	utterance_hen	utterance_bijiao	utterance_bijiao_neg_pos	utterance_hen_neg_comp	true_how	code
+ 0	context	sanity_check	sanity_check_key	utterance	binary_q	utterance_hen	utterance_bijiao	utterance_bijiao_neg_pos	utterance_hen_neg_comp	true_how	code
 0	张涛在比较三座城市的气温。他认为25度算是热的城市。北京30度。上海28度。广州35度。	哪个城市最热？	广州	广州热。	广州热吗？	广州很热。	广州比北京、上海热。	广州不热。但是，广州比北京、上海热。	广州很热。但是，广州不比北京、上海热。	necessarily	pos-t-comp-t
 1	陈芳在比较三本书的页数。她觉得200页算是厚的书。A书150页。B书300页。C书180页。	哪本书最厚？	B书	B书厚。	B书厚吗？	B书很厚。	B书比A书、C书厚。	B书不厚。但是，B书比A书、C书厚。	B书很厚。但是，B书不比A书、C书厚。	necessarily	pos-t-comp-t
 2	吴磊在比较三款手机的电池容量。他觉得4000毫安算是大容量的手机。X型号3800毫安。Y型号4500毫安。Z型号5000毫安。	哪款手机电池容量最大？	Z型号	Z型号大。	Z型号大吗？	Z型号很大。	Z型号比X型号、Y型号大。	Z型号不大。但是，Z型号比X型号、Y型号大。	Z型号很大。但是，Z型号不比X型号、Y型号大。	necessarily	pos-t-comp-t
