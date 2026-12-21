@@ -1,4 +1,4 @@
-Images used in the Vision-Language Model experiment, to visually present the world state. 
+This folder contains the images used in the Vision-Language Model experiment. 
 
 Images are based on this study:
 
