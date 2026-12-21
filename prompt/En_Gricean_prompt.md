@@ -1,4 +1,4 @@
-# The original Gricean reasoning guided prompt template:
+# The English translation of the original Gricean reasoning guided prompt template:
 
 ## system prompt
 Given a context where two readings positives and comparatives are both true, what is the probability that the salient reading of the utterance "Kai gao" is comparative? Respond with a number between 0 and 1, where 0 means completely unlikely and 1 means completely likely.
