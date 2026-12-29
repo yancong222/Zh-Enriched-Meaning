@@ -5,14 +5,12 @@ Cong, Yan. (2027). Ambiguity in Language Models Can Be Characterized Pragmatical
 This repository contains the code and datasets from the paper *Ambiguity in Language Models can be characterized pragmatically*. For questions, reach out to cong4 at purdue dot edu. The study concerns how pragmatic competence can be operationalized to yield testable hypothesis. 
 
 
-## Dataset Documentation
+## HuggingFace Datasets
 
 [Enriched Meaning Dataset](https://huggingface.co/datasets/CALM-Lab-Purdue/EnrichedMeaningDataset)
 
 
-## Repository Structure
-
-The repository is organized into the following directories:
+## Content
 
 ```text
 Zh-Enriched-Meaning/
