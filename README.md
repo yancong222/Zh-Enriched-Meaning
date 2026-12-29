@@ -1,10 +1,8 @@
 # Zh-Enriched-Meaning
 
-Cong, Yan. (2027). Ambiguity in Language Models can be characterized pragmatically: Evidence from degree expressions in Chinese. In *Transactions of the Association for Computational Linguistics*. 
+Cong, Yan. (2027). Ambiguity in Language Models Can Be Characterized Pragmatically: Evidence from Degree Expressions in Chinese. In *Transactions of the Association for Computational Linguistics*. 
 
-The paper concerns how pragmatic competence can be operationalized to yield testable hypothesis. 
-
-This repository contains the code and datasets from the paper *Ambiguity in Language Models can be characterized pragmatically: Evidence from degree expressions in Chinese*. For questions, reach out to cong4 at purdue dot edu.
+This repository contains the code and datasets from the paper *Ambiguity in Language Models can be characterized pragmatically*. For questions, reach out to cong4 at purdue dot edu. The study concerns how pragmatic competence can be operationalized to yield testable hypothesis. 
 
 
 ## Dataset Documentation
